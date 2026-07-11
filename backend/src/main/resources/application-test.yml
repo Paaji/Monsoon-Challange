@@ -1,0 +1,10 @@
+spring:
+  security:
+    user:
+      name: actuator
+      password: ${ACTUATOR_PASSWORD:admin123}
+      roles: ACTUATOR
+
+logging:
+  level:
+    com.example.cookingplanner: DEBUG
